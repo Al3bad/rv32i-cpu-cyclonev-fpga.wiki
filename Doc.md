@@ -13,6 +13,7 @@ This page is just for me documenting my progress for this project (v2). It is pr
 ## Setting up the project
 
 - A quartus project was generated with a boilerplate code using the System Builder tool from Terisic. This tools can only be run on Windows OS so the project was generated there.
-- The boilerplate project was commit in a new branch called `v2`.
+- The boilerplate project was committed in a new branch called `v2`.
+- Then it was cloned and opened in Quartus Prime in the Linux machine.
 
 
