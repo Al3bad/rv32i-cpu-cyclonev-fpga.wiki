@@ -10,6 +10,14 @@ This page is just for me documenting my progress for this project (v2). It is pr
   - Run `setup.sh` bash script
   - Follow the installation process
 
+## ModelSim on Linux (Arch Linux)
+
+ModelSim software requires both 64 and 32-bit libraries, so an error might be displayed on the terminal when trying to run ModelSim (`vsim`) due to missing libraries. I'm an Arch Linux user, so installing the following 32-bit packages solved the problem ([reference](https://gist.github.com/dries007/36c31fb8b2d712dfb41c6709f16e6e66)):
+
+```bash
+sudo pacman -S --needed lib32-expat lib32-fontconfig lib32-freetype2 lib32-glibc lib32-gtk2 lib32-libcanberra lib32-libpng lib32-libpng12 lib32-libice lib32-libsm lib32-util-linux lib32-ncurses lib32-zlib lib32-libx11 lib32-libxau lib32-libxdmcp lib32-libxext lib32-libxft lib32-libxrender lib32-libxt lib32-libxtst
+```
+
 ## Setting up the project
 
 - A quartus project was generated with a boilerplate code using the System Builder tool from Terisic. This tools can only be run on Windows OS so the project was generated there.
